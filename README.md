@@ -3,7 +3,7 @@
 A camera-free showroom monitor on a Raspberry Pi. Two ultrasonic sensors measure how long someone stays near each product, LEDs and buzzers respond on the spot, and a live web dashboard mirrors what is happening and suggests a related product.
 
 SEP 769 Cyber-Physical Systems, Group 12, McMaster University, June 2026.
-Team: Roshni S Rana, Chironjib Datta Chinmoy, Daniel Ebere, Iliyan Moosani.
+Team: Roshni S Rana, Chironjib Datta Chinmoy, Daniel Ebere, Iliyan Moosani, and [Amir Pourhaji](https://github.com/JetRoboticAI) (supervisor).
 
 **Project page with the demo videos:** https://danecono2016.github.io/smart-showroom/
 **Final report:** [docs/final_report.pdf](docs/final_report.pdf) · **Slides:** [docs/presentation.pptx](docs/presentation.pptx)
